@@ -1,0 +1,6 @@
+{
+  "name": "For you, Alfiya",
+  "description": "A cinematic Christmas love story for Alfiya with synchronized song playback and lyric captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
